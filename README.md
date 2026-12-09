@@ -22,8 +22,8 @@ I work at the intersection of data science and generative AI — designing multi
 
 Currently focused on **agentic AI**, **conversational systems**, and **workflow automation**, with a growing interest in knowledge graphs and long-term agent memory.
 
-- AI Engineer @ **AiProff.ai** — building a 5-agent LangGraph procurement negotiation engine and multi-tenant document intelligence pipelines
-- Former Project Intern @ **DRDO** (Stealth & Camouflage Division) — automated analysis of large-scale experimental datasets
+- AI Engineer @ **AiProff.ai** 
+- Former Project Intern @ **DRDO** (Stealth & Camouflage Division) 
 - B.Tech, Electronics & Communication Engineering — MMMUT, Gorakhpur
 
 ---
